@@ -158,8 +158,11 @@ jobs:
               "另外打开一个会话",
               "看看改了啥（Git，包含未跟踪文件）",
               "设置自动动作",
-              "工作目录 · 恢复会话",
-              "工作目录 · 复制会话",
+              # The prompt title is formatted at runtime from a fixed prefix and an action label.
+              # Check the literal fragments separately; the concatenated display text is not stored.
+              "工作目录 · ",
+              "恢复会话",
+              "复制会话",
               "会话目录 = 会话最近记录的工作目录",
               "当前目录 = 你现在所在的工作目录",
               "使用会话目录",
